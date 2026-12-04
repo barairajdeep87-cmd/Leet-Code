@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0075-sort-colors) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0074-search-a-2d-matrix) |
 ## Sorting
 |  |
@@ -155,4 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0014-longest-common-prefix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
