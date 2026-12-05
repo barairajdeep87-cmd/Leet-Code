@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0119-pascals-triangle-ii) |
 | [0136-single-number](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0229-majority-element-ii) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0119-pascals-triangle-ii) |
 ## Math
 |  |
 | ------- |
