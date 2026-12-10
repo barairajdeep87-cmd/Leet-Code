@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0485-max-consecutive-ones) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2295-replace-elements-in-an-array](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/2295-replace-elements-in-an-array) |
 ## Greedy
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0290-word-pattern) |
+| [2295-replace-elements-in-an-array](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/2295-replace-elements-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -168,4 +170,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0054-spiral-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
