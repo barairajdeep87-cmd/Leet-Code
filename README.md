@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0290-word-pattern) |
 | [1021-remove-outermost-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
@@ -111,11 +112,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/barairajdeep87-cmd/Leet-Code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bit Manipulation
 |  |
 | ------- |
